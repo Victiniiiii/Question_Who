@@ -1,6 +1,6 @@
 # Question Who
 
-Game Link: https://spy-game-production-faa7.up.railway.app/
+Game Link: The game is currently not available due to my Railway free tier expiring. Feel free to copy the repository and host it anywhere you want.
 
 ## Technologies
 
