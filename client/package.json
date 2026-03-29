@@ -1,0 +1,19 @@
+{
+	"name": "question-who-client",
+	"version": "2.0.0",
+	"description": "Question Who — client",
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "tsc && vite build",
+		"preview": "vite preview"
+	},
+	"dependencies": {
+		"@supabase/supabase-js": "^2.49.4"
+	},
+	"devDependencies": {
+		"sass": "^1.98.0",
+		"typescript": "^5.8.2",
+		"vite": "^6.2.0"
+	}
+}

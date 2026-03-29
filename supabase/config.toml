@@ -1,0 +1,58 @@
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 15
+
+[studio]
+enabled = true
+port = 54323
+
+[inbucket]
+enabled = true
+port = 54324
+
+[storage]
+enabled = true
+file_size_limit = "50MiB"
+
+[auth]
+enabled = true
+site_url = "http://localhost:5173"
+additional_redirect_urls = ["https://localhost:5173"]
+jwt_expiry = 3600
+enable_refresh_token_rotation = true
+refresh_token_reuse_interval = 10
+
+[auth.email]
+enable_signup = false   # we only use anonymous auth
+
+[functions.create-lobby]
+verify_jwt = true
+
+[functions.join-lobby]
+verify_jwt = true
+
+[functions.start-game]
+verify_jwt = true
+
+[functions.get-my-question]
+verify_jwt = true
+
+[functions.submit-answer]
+verify_jwt = true
+
+[functions.submit-vote]
+verify_jwt = true
+
+[functions.advance-phase]
+verify_jwt = true
+
+[functions.kick-player]
+verify_jwt = true

@@ -4,9 +4,8 @@ Game Link: The game is currently not available due to my Railway free tier expir
 
 ## Technologies
 
-Made from scratch with **TypeScript** for the server and **JavaScript** for the client. (Runs with ts-node) 
-Hosted in **Railway** using **NodeJS**.
-Communicates with the players using **WebSockets**.
+Made from scratch with **TypeScript**.
+Communicates with the players using **Supabase RLS**.
 Used **SCSS** for styling.
 
 ## What is this project ?
@@ -30,20 +29,3 @@ If the crowd is correct, they get a point, if not the spy gets the points.
 ![image](https://github.com/user-attachments/assets/824405c4-cc49-41b5-b0f4-8cd3ad646f22)
 ![image](https://github.com/user-attachments/assets/17c9f4c8-2fac-4793-8cb6-016729cff1da)
 ![image](https://github.com/user-attachments/assets/d6db220e-0781-4e6e-b677-d1ba3f08da5e)
-
-## Planned improvements
-
-- Add more profile pictures
-- Make a profile picture selecting modal, where all of them are visible at the same time for not toggling for long
-- Translate some of the emojis to English and French
-- The flags should change the language when pressed
-- Make the buttons larger (generally)
-- Show who didn't vote yet at the voting phase
-- Show the spy's question at the end of the game
-- Extra points for the people who successfully guessed the spy, minus points for those who didn't
-- Pressing enter should send the answers
-- Add emoji spamming like in google meet
-- Add voice effects
-- Page title should change according to the selected language
-- Change the arrows so they are not so weird
-- Dark mode
